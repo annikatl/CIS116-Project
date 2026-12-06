@@ -1,0 +1,25 @@
+# runs on startup, tries to open a saved pantry file. if there isn't one, a new one is created
+def start_pantry(filename):
+  # loads the pantry from a file or creates a new one, returns the pantry dictionary
+  pantry = {}
+  try:
+    file = open(filename, "r")
+  except FileNotFoundError:
+    # makes and empty file so it exists
+    file = open(filename, "w")
+    file.close()
+    print ("No saved pantry found. Starting a new one")
+    return pantry
+
+  for line in file:
+    if line.strip() != "":
+      result = start_pantry(line)
+      if result is None:
+        print (f"Skipping bad line in {filename}: {line.strip()}")
+      else:
+        name, quantity, unit = result
+        pantry[name] = {"quantity": quantity, "unit": unit}
+
+  file.close()
+  print(f"Loaded {len(pantry)} item(s) from {filename}.")
+  return pantry
