@@ -12,7 +12,7 @@ def match_recipe(pantry,recipe):
 
       if item in pantry and pantry[item]["quantity"] >= required:
         matched.append(item)
-    else:
+      else:
         missing.append(item)
       
-return matched, missing
+  return matched, missing
