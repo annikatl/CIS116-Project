@@ -1,1 +1,9 @@
 I figured this would be a good place to keep track of our variable names and stuff
+def menu
+# shows the main menu and directs the user into the different "areas"
+
+def pantry
+#stores all the items and amounts
+
+def recipe_storage
+# stores files
