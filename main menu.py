@@ -5,20 +5,18 @@ def main_menu():
   # keeps asking until user enters a valid menu choice
   print ("Welcome to Pantry Helper!")
   on = True
-  print ("1. View items in pantry \n 2. Manage pantry (add/find/update) \n 3. Go to grocery store \n 4. Upload a recipe \n 5. View recipes \n 6. What can I cook? \n 7. Save and Exit") 
+  print ("1. View/Manage pantry (add/find/update) \n 2. Go to grocery store \n 3. Upload a recipe \n 4. View recipes \n 5. What can I cook? \n 6. Save and Exit") 
   while on:
     choice = input("Please choose from the options by entering the corresponding number")
     if choice == "1":
       view_pantry(pantry)
     elif choice == "2":
-      pantry_menu(pantry)
-    elif choice == "3":
       grocery_store(grocery)
-    elif choice == "4":
+    elif choice == "3":
       upload_recipe(upload)
-    elif choice == "5":
+    elif choice == "4":
       view_recipe(view)
-    elif choice == "6":
+    elif choice == "5":
       cooker(cook)
     else:
       print ("Goodbye!")
