@@ -2,6 +2,7 @@
 from recipes import load_recipes, view_recipe, upload_recipe
 from pantry import start_pantry, view_pantry, pantry_menu, save_pantry
 from grocery_store import grocery_store
+from cooker import cooker
 # Step 1, main menu, enter into the different areas of the application
 def main_menu():
   # keeps asking until user enters a valid menu choice
