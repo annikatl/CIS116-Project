@@ -35,7 +35,7 @@ def start_pantry(filename):
 
   for line in file:
     if line.strip() != "":
-      result = start_pantry(line)
+      result = pantry_by_line(line)
       if result is None:
         print (f"Skipping bad line in {filename}: {line.strip()}")
       else:
