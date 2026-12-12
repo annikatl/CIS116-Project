@@ -2,14 +2,14 @@ def match_recipe(pantry, recipe):
     missing = []
     matched = []
 
-ingredients = recipe["ingredients"]
+    ingredients = recipe["ingredients"]
 
-for item in ingredients:
-    required = ingredients[item]["quantity"]
+    for item in ingredients:
+        required = ingredients[item]["quantity"]
 
-      if item in pantry and pantry[item]["quantity"] >= required:
-         matched.append(item)
-      else:
-          missing.append(item)
+        if item in pantry and pantry[item]["quantity"] >= required:
+            matched.append(item)
+        else:
+            missing.append(item)
 
-return matched, missing
+    return matched, missing
