@@ -9,4 +9,7 @@ def recipe_storage
 # stores files
 FUNCTION NAMES AND PURPOSES
 main_menu: shows the options for the user to choose when they open the application and sends the user to the function based on input
+print_pantry: prints th pantry items, amount, and units in a table
+view pantry: runs print_pantry function and asks the user where to go next
+add_to_pantry: adds items to pantry during grocery shopping
 match_recipe: 
