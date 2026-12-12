@@ -1,7 +1,7 @@
 #Importing the recipes functions from recipes file
 from recipes import load_recipes, view_recipe, upload_recipe
 # Step 1, main menu, enter into the different areas of the application
-def main_menu()
+def main_menu():
   # keeps asking until user enters a valid menu choice
   print ("Welcome to Pantry Helper!")
   on = True
@@ -23,6 +23,14 @@ def main_menu()
     else:
       print ("Goodbye!")
       on = False
-      
+
+#Loads the recipes and runs the program
+recipes = load_recipes()
+upload = recipes
+view = recipes
+
+
+
+main_menu()
     
     
