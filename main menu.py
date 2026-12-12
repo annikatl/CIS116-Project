@@ -8,11 +8,12 @@ def main_menu():
   # keeps asking until user enters a valid menu choice
   print ("Welcome to Pantry Helper!")
   on = True
-  print ("1. View/Manage pantry (add/find/update) \n 2. Go to grocery store \n 3. Upload a recipe \n 4. View recipes \n 5. What can I cook? \n 6. Save and Exit") 
   while on:
+    print ("1. View/Manage pantry (add/find/update) \n 2. Go to grocery store \n 3. Upload a recipe \n 4. View recipes \n 5. What can I cook? \n 6. Save and Exit") 
     choice = input("Please choose from the options by entering the corresponding number")
     if choice == "1":
       view_pantry(pantry)
+      pantry_menu(pantry)
     elif choice == "2":
       grocery_store(grocery)
     elif choice == "3":
@@ -21,9 +22,11 @@ def main_menu():
       view_recipe(view)
     elif choice == "5":
       cooker(cook)
-    else:
+    elif choice == "6":
       print ("Goodbye!")
       on = False
+    else:
+      print ("Invalid choice. Try again.")
 
 #Loads the recipes and runs the program
 recipes = load_recipes()
