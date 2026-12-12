@@ -1,3 +1,5 @@
+#Importing the recipes functions from recipes file
+from recipes import load_recipes, view_recipe, upload_recipe
 # Step 1, main menu, enter into the different areas of the application
 def main_menu()
   # keeps asking until user enters a valid menu choice
