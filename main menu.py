@@ -31,6 +31,7 @@ upload = recipes
 view = recipes
 pantry = start_pantry("pantry.txt")
 grocery= pantry
+cook = pantry
 
 
 main_menu()
