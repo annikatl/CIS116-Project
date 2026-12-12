@@ -1,6 +1,7 @@
 #Importing the recipes functions from recipes file and pantry.
 from recipes import load_recipes, view_recipe, upload_recipe
 from pantry import start_pantry, view_pantry, pantry_menu, save_pantry
+from grocery_store import grocery_store
 # Step 1, main menu, enter into the different areas of the application
 def main_menu():
   # keeps asking until user enters a valid menu choice
@@ -28,7 +29,9 @@ recipes = load_recipes()
 upload = recipes
 view = recipes
 pantry = start_pantry("pantry.txt")
+grocery= pantry
 
 
 main_menu()
 save_pantry(pantry, "pantry.txt")
+
