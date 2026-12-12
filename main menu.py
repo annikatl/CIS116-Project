@@ -27,9 +27,8 @@ def main_menu():
 recipes = load_recipes()
 upload = recipes
 view = recipes
-
+pantry = start_pantry("pantry.txt")
 
 
 main_menu()
-    
-    
+save_pantry(pantry, "pantry.txt")
